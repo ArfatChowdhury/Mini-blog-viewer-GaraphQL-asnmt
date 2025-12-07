@@ -8,7 +8,7 @@ import { RootStackParamList } from './types';
 
 const Stack = createStackNavigator<RootStackParamList>();
 
-const AppNavigation = () => {
+const AppNavigator = () => {
     return (
         <NavigationContainer>
             <Stack.Navigator initialRouteName="PostList">
@@ -20,4 +20,4 @@ const AppNavigation = () => {
     );
 };
 
-export default AppNavigation;
+export default AppNavigator;
