@@ -29,6 +29,7 @@ const Favorites = () => {
 const styles = StyleSheet.create({
     container: {
         flex: 1,
+        marginTop: '10%'
     },
     list: {
         padding: 16,

@@ -74,8 +74,8 @@ const PostDetails = () => {
 
             <View style={styles.fakeMutation}>
                 <Button
-                    title="Like Post (Mutation Demo)"
-                    onPress={() => alert('Liked! (Optimistic UI would go here)')}
+                    title="Like Post "
+                    onPress={() => alert('Liked!')}
                     color={theme === 'dark' ? '#ff4081' : '#e91e63'}
                 />
             </View>
@@ -87,6 +87,7 @@ const styles = StyleSheet.create({
     container: {
         flexGrow: 1,
         padding: 16,
+        marginTop: '10%'
     },
     center: {
         flex: 1,
